@@ -40,7 +40,7 @@ Last updated: 2026-01-15
 - Intro: none
 - End screen: "Bolt picked this one for you next. See you inside it!" (rules: point to the end-screen video, never name a specific next topic)
 - Description sign-off: "Made by Tiny Machines. Sources are listed below."
-- Disclosure: mark as altered or synthetic content when uploading
+- Disclosure: none for the flat 2D animation; check YouTube's altered or synthetic content rules if an episode uses realistic visuals or voices
 
 ## Research rules
 - Sourcing standard: default
