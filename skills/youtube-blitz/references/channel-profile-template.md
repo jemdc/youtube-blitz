@@ -15,7 +15,7 @@ Last updated: <YYYY-MM-DD>
 - Who: <age range, knowledge level>
 - Where: <global or countries>
 - Language and spelling: <e.g. English, US spelling>
-- Creator's region and time zone: <for timely hooks and local angles>
+- Creator's region and time zone: <for publish timing and local angles; timely hooks follow the audience's calendar>
 
 ## Format
 - Style: <faceless animated / presenter / ...>

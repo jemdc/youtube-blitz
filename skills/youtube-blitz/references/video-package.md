@@ -6,7 +6,7 @@ Build each package as one document (an artifact or doc if your environment suppo
 2. **Fact sheet.** Numbered facts (F1, F2, ...), each with source, link and tier. Flag weak ones.
 3. **Story map.** Acts with timestamps, the twist act highlighted. Add a simple diagram if your environment can draw one.
 4. **Voice and character notes.** How the narration should sound, following the profile's narration setup. If the channel has a host or mascot, their role and personality in this episode.
-5. **Hooks.** Three to five options for the first 5 to 15 seconds, with a recommended pick and why.
+5. **Hooks.** Three to five options for the first 15 seconds, with a recommended pick and why.
 6. **Full script.** Numbered scenes. Each scene has:
    - **VO:** the narration, formatted for the profile's narration setup (see narration-and-visuals.md);
    - **VISUAL:** what's on screen;
